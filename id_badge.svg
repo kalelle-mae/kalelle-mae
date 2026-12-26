@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="540" viewBox="0 0 860 540">
+  <defs>
+    <style>.mono { font-family: 'Fira Code', 'Courier New', monospace; }</style>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#b89a7a" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!--
+    Theme palette:
+      #fdf6ec  = warm white / main bg
+      #f0e6d3  = beige / left panel bg
+      #e8d5bb  = mid beige / title bar
+      #d4b896  = brown-beige / dividers & borders
+      #8b6343  = warm brown / section labels
+      #5c3d1e  = dark brown / username, headings
+      #3b2208  = darkest brown / body text
+      #a07040  = mid brown / dots leaders
+      #c8a882  = light brown / status bar
+  -->
+
+  <!-- WINDOW -->
+  <rect x="20" y="20" width="820" height="500" rx="12" fill="#fdf6ec" filter="url(#shadow)"/>
+
+  <!-- Title bar -->
+  <rect x="20" y="20" width="820" height="38" rx="12" fill="#e8d5bb"/>
+  <rect x="20" y="44" width="820" height="14" fill="#e8d5bb"/>
+
+  <!-- Traffic lights -->
+  <circle cx="50" cy="39" r="7" fill="#ff5f57"/>
+  <circle cx="72" cy="39" r="7" fill="#febc2e"/>
+  <circle cx="94" cy="39" r="7" fill="#28c840"/>
+
+  <!-- Title bar text -->
+  <text x="430" y="44" text-anchor="middle" class="mono" font-size="13" fill="#8b6343">kalelle-mae ~ /profile &#x2014; zsh</text>
+
+  <!-- Active dot + label -->
+  <circle cx="787" cy="39" r="5" fill="#28c840" filter="url(#glow)"/>
+  <text x="796" y="44" class="mono" font-size="11" fill="#28c840">active</text>
+
+  <!-- Titlebar divider -->
+  <line x1="20" y1="58" x2="840" y2="58" stroke="#d4b896" stroke-width="1"/>
+
+  <!-- LEFT PANEL -->
+  <rect x="20" y="58" width="285" height="462" fill="#f0e6d3"/>
+
+  <!-- Cat image centered in left panel -->
+  <image href="silhou.svg" x="5" y="120" width="300" height="300"/>
+
+  <!-- Vertical divider -->
+  <line x1="305" y1="58" x2="305" y2="520" stroke="#d4b896" stroke-width="1"/>
+
+  <!-- RIGHT PANEL -->
+  <rect x="305" y="58" width="535" height="462" fill="#fdf6ec"/>
+
+  <!-- Username -->
+  <text x="335" y="98" class="mono" font-size="17" font-weight="600" fill="#5c3d1e">kalelle-mae</text>
+  <line x1="335" y1="106" x2="820" y2="106" stroke="#d4b896" stroke-width="1"/>
+
+  <!-- Info rows -->
+  <text x="335" y="132" class="mono" font-size="12.5" fill="#8b6343">Name:</text>
+  <text x="430" y="132" class="mono" font-size="12.5" fill="#c8a882">.................</text>
+  <text x="602" y="132" class="mono" font-size="12.5" fill="#3b2208">Kalelle Mae Victorio</text>
+
+  <text x="335" y="154" class="mono" font-size="12.5" fill="#8b6343">Role:</text>
+  <text x="430" y="154" class="mono" font-size="12.5" fill="#c8a882">.................</text>
+  <text x="602" y="154" class="mono" font-size="12.5" fill="#3b2208">Frontend Dev &#xB7; SQA</text>
+
+  <text x="335" y="176" class="mono" font-size="12.5" fill="#8b6343">Uptime:</text>
+  <text x="430" y="176" class="mono" font-size="12.5" fill="#c8a882">.................</text>
+  <text x="602" y="176" class="mono" font-size="12.5" fill="#3b2208">22 yrs</text>
+
+  <text x="335" y="198" class="mono" font-size="12.5" fill="#8b6343">Location:</text>
+  <text x="430" y="198" class="mono" font-size="12.5" fill="#c8a882">.................</text>
+  <text x="602" y="198" class="mono" font-size="12.5" fill="#3b2208">Philippines (UTC+8)</text>
+
+  <text x="335" y="220" class="mono" font-size="12.5" fill="#8b6343">Stack:</text>
+  <text x="430" y="220" class="mono" font-size="12.5" fill="#c8a882">.................</text>
+  <text x="602" y="220" class="mono" font-size="12.5" fill="#3b2208">React &#xB7; Node &#xB7; TypeScript</text>
+
+  <text x="335" y="242" class="mono" font-size="12.5" fill="#8b6343">Off-Keyboard:</text>
+  <text x="430" y="242" class="mono" font-size="12.5" fill="#c8a882">.................</text>
+  <text x="602" y="242" class="mono" font-size="12.5" fill="#3b2208">Valorant &#x1F3AE;</text>
+
+  <line x1="335" y1="258" x2="820" y2="258" stroke="#d4b896" stroke-width="1"/>
+
+  <!-- Telemetry -->
+  <text x="335" y="280" class="mono" font-size="13" font-weight="600" fill="#5c3d1e">Telemetry</text>
+
+  <text x="335" y="304" class="mono" font-size="12" fill="#8b6343">GitHub:</text>
+  <text x="410" y="304" class="mono" font-size="12" fill="#c8a882">.................</text>
+  <text x="582" y="304" class="mono" font-size="12" fill="#3b2208">github.com/kalelle-mae</text>
+
+  <!-- Languages -->
+  <text x="335" y="332" class="mono" font-size="12" fill="#8b6343">Languages</text>
+
+  <!-- bar track -->
+  <rect x="335" y="341" width="470" height="13" rx="6" fill="#e8d5bb"/>
+  <!-- segments -->
+  <rect x="335" y="341" width="211" height="13" rx="6" fill="#8b6343"/>
+  <rect x="546" y="341" width="118" height="13" fill="#c8956c"/>
+  <rect x="664" y="341" width="94"  height="13" fill="#d4a86a"/>
+  <rect x="758" y="341" width="47"  height="13" rx="6" fill="#a07858"/>
+
+  <circle cx="342" cy="368" r="5" fill="#8b6343"/>
+  <text x="351" y="372" class="mono" font-size="10" fill="#a07040">TypeScript 45%</text>
+  <circle cx="455" cy="368" r="5" fill="#c8956c"/>
+  <text x="464" y="372" class="mono" font-size="10" fill="#a07040">JavaScript 25%</text>
+  <circle cx="568" cy="368" r="5" fill="#d4a86a"/>
+  <text x="577" y="372" class="mono" font-size="10" fill="#a07040">HTML 20%</text>
+  <circle cx="655" cy="368" r="5" fill="#a07858"/>
+  <text x="664" y="372" class="mono" font-size="10" fill="#a07040">CSS 10%</text>
+
+  <line x1="335" y1="386" x2="820" y2="386" stroke="#d4b896" stroke-width="1"/>
+
+  <!-- Contact -->
+  <text x="335" y="408" class="mono" font-size="13" font-weight="600" fill="#5c3d1e">Contact</text>
+
+  <text x="335" y="432" class="mono" font-size="12" fill="#8b6343">LinkedIn:</text>
+  <text x="420" y="432" class="mono" font-size="12" fill="#c8a882">.................</text>
+  <text x="592" y="432" class="mono" font-size="12" fill="#3b2208">linkedin.com/in/kalelle-victorio</text>
+
+  <text x="335" y="454" class="mono" font-size="12" fill="#8b6343">Instagram:</text>
+  <text x="420" y="454" class="mono" font-size="12" fill="#c8a882">.................</text>
+  <text x="592" y="454" class="mono" font-size="12" fill="#3b2208">@kmd._.b</text>
+
+  <text x="335" y="476" class="mono" font-size="12" fill="#8b6343">Discord:</text>
+  <text x="420" y="476" class="mono" font-size="12" fill="#c8a882">.................</text>
+  <text x="592" y="476" class="mono" font-size="12" fill="#3b2208">kmd._.b</text>
+
+  <!-- STATUS BAR -->
+  <rect x="20" y="496" width="820" height="24" fill="#e8d5bb"/>
+  <rect x="20" y="508" width="820" height="12" rx="12" fill="#e8d5bb"/>
+
+  <rect x="28"  y="500" width="64" height="16" rx="4" fill="#8b6343"/>
+  <text x="60"  y="512" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#fdf6ec">[0] main</text>
+  <text x="104" y="512" class="mono" font-size="11" fill="#5c3d1e">kalelle-mae:~$</text>
+  <text x="530" y="512" class="mono" font-size="11" fill="#a07040">UTC+8  |  UTF-8  |  github.com/kalelle-mae</text>
+
+</svg>
